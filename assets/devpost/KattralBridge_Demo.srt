@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:11,900
+KattralBridge — Ryze Hacks 2026 (Accessible Education): Understand Engineering. Learn in Your Language.
+
+2
+00:00:12,000 --> 00:00:33,900
+Live Dashboard: Structured 5-stage loop & honest Demo Mode status indicator.
+
+3
+00:00:34,000 --> 00:01:04,900
+AI Tutor: Process Scheduling explained in Tamil + English across 8 structured learning sections.
+
+4
+00:01:05,000 --> 00:01:28,900
+Practice Quiz: Validation checks, instant grading, misconception feedback & completion score.
+
+5
+00:01:29,000 --> 00:01:48,900
+Smart Notes & Learning Progress: Persistence after refresh & calculated topic accuracy bars.
+
+6
+00:01:49,000 --> 00:02:08,900
+Accessibility Mode: 130% scaling, High Readability, Low-Data Mode, keyboard focus & TTS check.
+
+7
+00:02:09,000 --> 00:02:24,900
+Architecture & Verification: 7/7 pytest + 4/4 Vitest automated passes & live Chrome desktop/mobile QA.
+
+8
+00:02:25,000 --> 00:02:39,400
+KattralBridge — Understand Engineering. Learn in Your Language.

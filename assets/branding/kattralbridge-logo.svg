@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 104" fill="none">
+  <!-- Standalone Geometric Mark -->
+  <g transform="translate(8, 14)">
+    <rect width="76" height="76" rx="16" fill="#0B4F3E" stroke="#F57C00" stroke-width="3.5" />
+    <!-- Geometric Open Book Base -->
+    <path
+      d="M17 53.5C23 50.5 30.5 50.5 38 53.5C45.5 50.5 53 50.5 59 53.5V45C53 42 45.5 42 38 45C30.5 42 23 42 17 45V53.5Z"
+      fill="#F6EBD3"
+    />
+    <path d="M38 45V53.5" stroke="#0B4F3E" stroke-width="2.8" stroke-linecap="round" />
+    <!-- Geometric Bridge Arch -->
+    <path
+      d="M14 44C19.5 28.5 27.8 22.5 38 22.5C48.2 22.5 56.5 28.5 62 44"
+      stroke="#F57C00"
+      stroke-width="5.2"
+      stroke-linecap="round"
+    />
+    <!-- Connection Keystone Node -->
+    <circle cx="38" cy="22.5" r="5.8" fill="#F6EBD3" stroke="#F57C00" stroke-width="2.8" />
+  </g>
+
+  <!-- Crisp Horizontal Wordmark on Transparent Canvas -->
+  <text
+    x="104"
+    y="56"
+    fill="#F6EBD3"
+    font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif"
+    font-size="38"
+    font-weight="800"
+    letter-spacing="-0.6"
+  >Kattral<tspan fill="#F57C00">Bridge</tspan></text>
+  <text
+    x="105"
+    y="80"
+    fill="#E5D6B8"
+    font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif"
+    font-size="13"
+    font-weight="700"
+    letter-spacing="0.4"
+  >UNDERSTAND ENGINEERING. LEARN IN YOUR LANGUAGE.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0B4F3E" stroke="#F57C00" stroke-width="3.5" />
+  <!-- Geometric Open Knowledge Book Base -->
+  <path
+    d="M14 45C19 42.5 25.5 42.5 32 45C38.5 42.5 45 42.5 50 45V38C45 35.5 38.5 35.5 32 38C25.5 35.5 19 35.5 14 38V45Z"
+    fill="#F6EBD3"
+  />
+  <path d="M32 38V45" stroke="#0B4F3E" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Geometric Bridge Arch -->
+  <path
+    d="M12 37C16.5 24 23.5 19 32 19C40.5 19 47.5 24 52 37"
+    stroke="#F57C00"
+    stroke-width="4.8"
+    stroke-linecap="round"
+  />
+  <!-- Connection Keystone Node -->
+  <circle cx="32" cy="19" r="5" fill="#F6EBD3" stroke="#F57C00" stroke-width="2.8" />
+</svg>
